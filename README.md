@@ -38,6 +38,7 @@ Estudante de Sistemas de Informação focado em **Desenvolvimento** e **Banco de
 * Algoritmos e Técnicas de Programação
 * Modelagem de Dados
 * Lógica e Matemática Computacional
+* Algoritmo e Estrutura de Dados
 
 
 ---
